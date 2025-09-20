@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Travels</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, nav, footer { background: #0077b6; color: white; text-align: center; padding: 10px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; }
+    section { padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    table, th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    img { width: 250px; height: 150px; margin: 10px; border-radius: 5px; }
+    form input, form select { margin: 5px 0; padding: 8px; width: 100%; max-width: 300px; }
+    form button { padding: 8px 15px; background: #0077b6; color: white; border: none; cursor: pointer; }
+    ul { list-style-type: square; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dream Travels</h1>
+  <p>Explore the world with us</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#packages">Packages</a>
+  <a href="#booking">Booking</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to Dream Travels</h2>
+  <img src="https://picsum.photos/1200/400" alt="Travel Banner" style="width:100%;height:300px;object-fit:cover;">
+  <p>Your adventure begins here. Find the best packages, explore amazing destinations, and create unforgettable memories.</p>
+</section>
+
+<section id="packages">
+  <h2>Our Tour Packages</h2>
+  <table>
+    <tr>
+      <th>Package</th>
+      <th>Destination</th>
+      <th>Duration</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Beach Escape</td>
+      <td>Goa</td>
+      <td>5 Days</td>
+      <td>₹25,000</td>
+    </tr>
+    <tr>
+      <td>Mountain Adventure</td>
+      <td>Manali</td>
+      <td>7 Days</td>
+      <td>₹40,000</td>
+    </tr>
+    <tr>
+      <td>City Explorer</td>
+      <td>Delhi & Jaipur</td>
+      <td>4 Days</td>
+      <td>₹20,000</td>
+    </tr>
+  </table>
+</section>
+
+<section id="booking">
+  <h2>Book Your Trip</h2>
+  <form>
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br>
+    <label>Travel Dates:</label><br>
+    <input type="date" name="start_date"> to <input type="date" name="end_date"><br>
+    <label>Destination:</label><br>
+    <input type="text" name="destination"><br>
+    <label>Choose Package:</label><br>
+    <select name="package">
+      <option>Beach Escape</option>
+      <option>Mountain Adventure</option>
+      <option>City Explorer</option>
+    </select><br>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<section id="gallery">
+  <h2>Travel Gallery</h2>
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=200" 
+         data-large="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" 
+         alt="Beach">
+         <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=200" 
+         data-large="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" 
+         alt="Mountain">
+         <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=200" 
+         data-large="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" 
+         alt="Forest">
+  <p>Must-Visit Places:</p>
+  <ul>
+    <li>Baga Beach, Goa</li>
+    <li>Solang Valley, Manali</li>
+    <li>India Gate, Delhi</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: info@dreamtravels.com</p>
+  <p>Phone: +91-9876543210</p>
+  <p>Follow us on:
+    <a href="#">Facebook</a> | 
+    <a href="#">Instagram</a> | 
+    <a href="#">Twitter</a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Dream Travels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
